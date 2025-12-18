@@ -1,0 +1,2 @@
+node_id,node_name,node_type,city,state,country,latitude,longitude,notes
+REF_LA_01,Los Angeles Refinery Cluster (Carson/Wilmington),refinery,Los Angeles,CA,USA,33.83,-118.27,Representative centroid for the LA-area refinery complex (Carson/Wilmington). Use actual facility coordinates if modeling specific refineries.

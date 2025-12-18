@@ -1,0 +1,2 @@
+node_id,node_name,node_type,city,state,country,latitude,longitude,notes
+PORT_LA_01,Port of Los Angeles (San Pedro),port,Los Angeles,CA,USA,33.732,-118.27,Representative centroid for POLA marine terminal area (San Pedro).

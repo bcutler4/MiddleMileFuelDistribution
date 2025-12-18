@@ -1,0 +1,8 @@
+node_id,node_name,node_type,city,state,country,latitude,longitude,notes
+TERM_LA_01,Terminal Cluster - Los Angeles,terminal_cluster,Los Angeles,CA,USA,34.0522,-118.2437,City/metro centroid for LA terminal cluster.
+TERM_SD_01,Terminal Cluster - San Diego,terminal_cluster,San Diego,CA,USA,32.7157,-117.1611,City/metro centroid for San Diego terminal cluster.
+TERM_COLTON_01,Terminal Cluster - Colton,terminal_cluster,Colton,CA,USA,34.0739,-117.3137,City centroid for Colton (Inland Empire) terminal cluster.
+TERM_BARSTOW_01,Terminal Cluster - Barstow,terminal_cluster,Barstow,CA,USA,34.8958,-117.0173,City centroid for Barstow terminal cluster.
+TERM_IMPERIAL_01,Terminal Cluster - Imperial,terminal_cluster,Imperial,CA,USA,32.8476,-115.5694,"City centroid for Imperial, CA terminal cluster (Imperial Valley)."
+TERM_PHOENIX_01,Terminal Cluster - Phoenix,terminal_cluster,Phoenix,AZ,USA,33.4484,-112.074,City/metro centroid for Phoenix terminal cluster.
+TERM_LV_01,Terminal Cluster - Las Vegas,terminal_cluster,Las Vegas,NV,USA,36.1699,-115.1398,City/metro centroid for Las Vegas terminal cluster.
